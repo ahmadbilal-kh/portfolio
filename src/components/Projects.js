@@ -25,7 +25,7 @@ const Projects = () => {
             <a
               target="_blank"
               rel="noopener noreferrer"
-              href="https://rms-system-kh.vercel.app//"
+              href="https://dinenova-kh.vercel.app/"
             >
               <button className="project-btn">View Project</button>
             </a>
